@@ -99,3 +99,6 @@ src/
 
 This project is licensed under the MIT License.
 
+## Keeping the database awake
+
+Supabase pauses free projects after about a week without activity. `api/ping.js` reads one product a day, on the schedule in `vercel.json`. Open `/api/ping` on the live site to check it: `ok: true` means the database is answering.
