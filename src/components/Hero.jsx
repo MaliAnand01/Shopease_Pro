@@ -73,6 +73,7 @@ const Hero = () => {
         
         {/* Typography Content */}
         <motion.div
+            className="@container min-w-0"
             initial={{ opacity: 0, x: -50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
@@ -88,7 +89,7 @@ const Hero = () => {
              </motion.span>
           </div>
 
-          <h1 className="text-6xl md:text-8xl lg:text-9xl font-black uppercase tracking-tighter leading-[0.85] text-black dark:text-white mb-10">
+          <h1 className="text-[min(3.75rem,17.5cqw)] md:text-[min(6rem,17.5cqw)] lg:text-[min(8rem,17.5cqw)] font-black uppercase tracking-tighter leading-[0.85] text-black dark:text-white mb-10">
             <span className="block overflow-hidden">
                 <motion.span initial={{ y: "100%" }} animate={{ y: 0 }} transition={{ duration: 1, delay: 0.3 }} className="block">Pure</motion.span>
             </span>
